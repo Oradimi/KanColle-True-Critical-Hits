@@ -1,6 +1,6 @@
 module.exports = (file, contents) => {
 	contents = contents.toString();
-    contents = contents.replace(/null\),.{0,99}<\=0x0\?.{0,99}\=0x0\:.{0,99}<\=.{0,99}\?.{0,99}\=0x2\:.{0,99}<0xf&&0x2\=\=.{0,99}&&\(_0x.{0,99}\=0x1\)/g, 
+    contents = contents.replace(/null\),.{0,99}<\=(0x)?0\?.{0,99}\=(0x)?0\:.{0,99}<\=.{0,99}\?.{0,99}\=(0x)?2\:.{0,99}<(0xf|15)&&(0x)?2\=\=.{0,99}&&\(.{0,99}\=(0x)?1\)/g, 
         "null)");
     return contents
 }
